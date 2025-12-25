@@ -1,0 +1,47 @@
+
+############################
+# BACKEND (Spring Boot / Eclipse / STS)
+############################
+
+# Maven build
+backend/bookmanagementbackend/target/
+
+# Application secrets
+backend/bookmanagementbackend/src/main/resources/application.properties
+
+# Eclipse / STS files
+backend/.metadata/
+backend/bookmanagementbackend/.classpath
+backend/bookmanagementbackend/.project
+backend/bookmanagementbackend/.settings/
+backend/bookmanagementbackend/.factorypath
+
+# Logs
+backend/bookmanagementbackend/*.log
+backend/bookmanagementbackend/*.log_info
+
+# Uploads (generated at runtime)
+backend/bookmanagementbackend/uploads/
+
+############################
+# FRONTEND (React / Vite)
+############################
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+############################
+# COMMON
+############################
+
+.env
+.DS_Store
+# Eclipse / STS workspace (IMPORTANT)
+.metadata/
+**/.metadata/
+**/bin/
+**/*.class
+**/.classpath
+**/.project
+**/.settings/
